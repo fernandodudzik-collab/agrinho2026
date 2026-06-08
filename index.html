@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech - O Futuro Sustentável do Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-high-contrast" aria-pressed="false">Alto Contraste</button>
+        <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+        <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" aria-label="AgroTech Home">Agro<span>Tech</span></a>
+            <nav aria-label="Navegação Principal">
+                <ul class="nav-links">
+                    <li><a href="#solucoes">Soluções</a></li>
+                    <li><a href="#carrossel-section">Inovações</a></li>
+                    <li><a href="#faq">Dúvidas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('http://googleusercontent.com/image_collection/image_retrieval/15859272866066845194_0') center/cover no-repeat;" aria-labelledby="hero-title">
+            <div class="hero-content scroll-reveal">
+                <h1 id="hero-title">Tecnologia Inteligente que Alimenta o Futuro</h1>
+                <p>Otimize sua produção agrícola com monitoramento em tempo real, IA aplicada ao campo e automação sustentável.</p>
+                <a href="#solucoes" class="btn-primary">Conhecer Soluções</a>
+            </div>
+        </section>
+
+        <section id="solucoes" class="solutions-section" aria-labelledby="solutions-title">
+            <div class="container">
+                <h2 id="solutions-title" class="section-title scroll-reveal">Nossas Soluções Digitais</h2>
+                <div id="grid-solucoes" class="grid-container scroll-reveal" role="region" aria-live="polite">
+                    </div>
+            </div>
+        </section>
+
+        <section id="carrossel-section" class="carousel-section" aria-labelledby="carousel-title">
+            <div class="container scroll-reveal">
+                <h2 id="carousel-title" class="section-title">Impacto em Números e Resultados</h2>
+                
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev" id="prev-slide" aria-label="Slide anterior">❮</button>
+                    
+                    <div class="carousel-track-container">
+                        <ul class="carousel-track" id="carousel-track" role="region" aria-live="polite">
+                            </ul>
+                    </div>
+                    
+                    <button class="carousel-btn next" id="next-slide" aria-label="Próximo slide">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section" aria-labelledby="faq-title">
+            <div class="container scroll-reveal">
+                <h2 id="faq-title" class="section-title">Perguntas Frequentes</h2>
+                <div id="accordion-container" class="accordion-container">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 AgroTech. Todos os direitos reservados. Focado em UX e Acessibilidade.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
